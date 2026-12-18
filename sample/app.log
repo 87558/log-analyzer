@@ -1,0 +1,9 @@
+2026-12-18 10:00:01 INFO  Service started
+2026-12-18 10:00:05 WARN  Disk usage 85%
+2026-12-18 10:01:12 ERROR Connection refused: db:5432
+2026-12-18 10:01:15 ERROR Connection refused: db:5432
+2026-12-18 10:02:30 INFO  Request GET /api/users 200
+2026-12-18 10:03:44 ERROR Timeout waiting for response from auth
+2026-12-18 10:04:10 WARN  Slow query: 3200ms
+2026-12-18 10:05:02 ERROR Connection refused: db:5432
+2026-12-18 10:06:00 INFO  Request GET /api/orders 200
