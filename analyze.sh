@@ -14,3 +14,6 @@ fi
 
 echo "=== Записи по уровням ==="
 awk '{print $3}' "$LOG_FILE" | sort | uniq -c | sort -rn 
+echo ""
+echo "=== Топ повторяющихся ошибок ==="
+grep " ERROR " "$LOG_FILE" | sed 's/.* ERROR *//' | sort | uniq -c | sort -rn | head -5
